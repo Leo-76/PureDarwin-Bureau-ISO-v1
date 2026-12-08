@@ -1,5 +1,5 @@
 
-# PureDarwin Bureau ISO
+# PureDarwin Bureau ISO (Minimal)
 
 ISO UEFI hybride du bureau PureDarwin 20.5 minimal (xfwm4, WhiteSur-Dark, dock).
 
